@@ -1,0 +1,30 @@
+Achievements — K. M. Zakaria Alam
+URL: https://www.zakaria-akib.me/achievements
+
+Header: Achievements
+Subtitle: Awards, competitions, and milestones I have earned along the way.
+
+1. 14th in the DIU Mathematics Olympiad
+Issuer: DIU Mathematical Society (DIUMS)
+Date: 2026
+Description: Got 14th place out of 909 students. There were two rounds, first a preliminary test and then a written exam. I successfully qualified for both rounds and won a crest, a certificate, a book, and prize money.
+
+2. National Robotics Championship (NRC)
+Issuer: RadioGear, IUBAT Innovation
+Date: 2026
+Description: Participated in the National Robotics Championship and finished the LFR track under 30 seconds. That put our team in the top 10 out of 98 teams.
+
+3. 2nd Runner-up in the Circuit Clash
+Issuer: IEEE DIU SB WIE Affinity Group
+Date: 2026
+Description: Participated in Circuit Clash and won 2nd runner-up by solving 5 out of 6 circuit problems.
+
+4. 1st Runner-up in the Code Master
+Issuer: IEEE DIU SB WIE Affinity Group
+Date: 2026
+Description: Participated alone in a duo-team contest and won 1st runner-up by solving all 6 competitive programming problems under 1 hour. Out of 15 participants, I was the only one to solve all 6 problems.
+
+5. 1st Runner-up in the Robo Kick
+Issuer: IEEE PES DIU SBC
+Date: 2026
+Description: Out of 8 teams, ours was the only team to reach the final without losing a match. In the final, we came back from 0–4 to tie 4–4, then lost on penalties to finish as 1st runner-up.

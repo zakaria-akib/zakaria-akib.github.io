@@ -1,0 +1,11 @@
+Research — K. M. Zakaria Alam
+URL: https://www.zakaria-akib.me/research
+
+Header: Research
+Subtitle: My ongoing studies, technical explorations, and research interests.
+
+1. [Research Paper/Study Title 01]
+Venue: [Conference/Journal/Lab Name]
+Date: [Year]
+Description: [Brief abstract or key takeaway from my research work.]
+Tags: [Topic 1], [Topic 2]

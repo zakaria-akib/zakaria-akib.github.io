@@ -1,0 +1,18 @@
+About Me — K. M. Zakaria Alam
+URL: https://www.zakaria-akib.me/about
+
+Header: About Me
+Subtitle: K. M. Zakaria Alam · Dhaka, Bangladesh
+
+BIO
+First-year EEE student at Daffodil International University. I love building different projects. I also have a strong interest in programming and coding.
+
+STATS
+- Projects: 1+
+- Achievements: 5+
+- CGPA: 3.91
+
+SKILLS
+- Electronics
+- Programming
+- Circuit Design & Wiring

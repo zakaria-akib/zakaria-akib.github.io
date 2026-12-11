@@ -1,0 +1,49 @@
+K. M. Zakaria Alam — Home
+URL: https://www.zakaria-akib.me/
+
+HERO
+Name: K. M. Zakaria Alam
+Description: First-year EEE student at Daffodil International University. I love building different projects. I also have a strong interest in programming and coding.
+Actions: Explore Projects | Get in Touch
+
+PROJECTS (PREVIEW)
+- Deathstorm V1 (LFR) | 2026 | Role: Team Leader & Developer
+  Our team has successfully built Deathstorm V1, a high-speed line follower robot. It uses PID control, an onboard 0.96-inch display, and built-in buttons for quick tuning. It runs at up to 1000 RPM and handles sharp 30°, 60°, and 90° turns.
+
+ACHIEVEMENTS (PREVIEW)
+1. 14th in the DIU Mathematics Olympiad (2026) — DIU Mathematical Society (DIUMS)
+   Got 14th place out of 909 students. There were two rounds, first a preliminary test and then a written exam. I successfully qualified for both rounds and won a crest, a certificate, a book, and prize money.
+2. National Robotics Championship (NRC) (2026) — RadioGear, IUBAT Innovation
+   Participated in the National Robotics Championship and finished the LFR track under 30 seconds. That put our team in the top 10 out of 98 teams.
+3. 2nd Runner-up in the Circuit Clash (2026) — IEEE DIU SB WIE Affinity Group
+   Participated in Circuit Clash and won 2nd runner-up by solving 5 out of 6 circuit problems.
+4. 1st Runner-up in the Code Master (2026) — IEEE DIU SB WIE Affinity Group
+   Participated alone in a duo-team contest and won 1st runner-up by solving all 6 competitive programming problems under 1 hour. Out of 15 participants, I was the only one to solve all 6 problems.
+5. 1st Runner-up in the Robo Kick (2026) — IEEE PES DIU SBC
+   Out of 8 teams, ours was the only team to reach the final without losing a match. In the final, we came back from 0–4 to tie 4–4, then lost on penalties to finish as 1st runner-up.
+
+EXPERIENCE (PREVIEW)
+- Deathstorm V1 (LFR) | Oct 27, 2026 - Present | Role: Team Leader & Developer
+  Our team has successfully built Deathstorm V1, a high-speed line follower robot. It uses PID control, an onboard 0.96-inch display, and built-in buttons for quick tuning. It runs at up to 1000 RPM and handles sharp 30°, 60°, and 90° turns.
+
+ACADEMICS (PREVIEW — EEE to SSC)
+1. Electrical and Electronic Engineering — Daffodil International University | Class of '30
+   CGPA 3.91/4.00 · L1-T3 (running)
+2. Higher Secondary Certificate (HSC) — Singra Damdama Pilot School and College | Class of '24
+   Golden A+ (5.00) · Marks: 1187/1300
+3. Secondary School Certificate (SSC) — Singra Damdama Pilot School and College | Class of '22
+   Golden A+ (5.00) · Marks: 1215/1300
+
+GET IN TOUCH
+Email: kmzakariaalam75@gmail.com
+Phone: +8801916801222
+Location: Dhaka, Bangladesh
+Facebook: https://www.facebook.com/zkrkjakb
+WhatsApp: https://wa.me/zakaria_akib
+LinkedIn: https://www.linkedin.com/in/zakaria-akib
+GitHub: https://www.github.com/zakaria-akib/
+Codeforces: https://codeforces.com/profile/spidercat
+AtCoder: https://atcoder.jp/users/zkrkjakb
+
+FOOTER
+© 2026 | K. M. Zakaria Alam | All rights reserved.

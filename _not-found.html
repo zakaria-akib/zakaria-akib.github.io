@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found - K. M. Zakaria Alam</title>
+  <script>
+    (function () {
+      var routes = ["projects", "achievements", "research", "experience", "gallery", "academics", "contact", "about"];
+      var clean = window.location.pathname.replace(/\/+$/, "").replace(/^\/+/, "").replace(/\.html$/i, "").toLowerCase();
+      if (routes.indexOf(clean) !== -1 && window.location.pathname !== "/" + clean) {
+        window.location.replace("/" + clean + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="description" content="The page you are looking for could not be found." />
+
+  <link rel="icon" href="https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png" type="image/png" />
+  <link rel="shortcut icon" href="https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png" type="image/png" />
+  <link rel="apple-touch-icon" href="https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png" />
+
+  <!-- Open Graph / Social & Search Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Portfolio - K. M. Zakaria Alam" />
+  <meta property="og:title" content="Page Not Found - K. M. Zakaria Alam" />
+  <meta property="og:description" content="The page you are looking for could not be found." />
+  <meta property="og:url" content="https://www.zakaria-akib.me/404" />
+  <meta property="og:image" content="https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png" />
+  <meta property="og:image:alt" content="K. M. Zakaria Alam" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Page Not Found - K. M. Zakaria Alam" />
+  <meta name="twitter:description" content="The page you are looking for could not be found." />
+  <meta name="twitter:image" content="https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "K. M. Zakaria Alam",
+    "url": "https://www.zakaria-akib.me/",
+    "image": "https://i.ibb.co.com/PzQbCzrK/IMG-FHD-MAIN.png"
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero">
+      <div class="container hero-stack">
+        <h1 class="hero-name">404</h1>
+        <p class="hero-desc">The page you are looking for could not be found.</p>
+        <div class="hero-actions">
+          <a href="/" class="btn btn-primary">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="/data/portfolio-data.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

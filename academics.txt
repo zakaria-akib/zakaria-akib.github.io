@@ -1,0 +1,47 @@
+Academics — K. M. Zakaria Alam
+URL: https://www.zakaria-akib.me/academics
+
+Header: Academics
+Subtitle: My educational background, relevant coursework, and academic activities.
+
+EDUCATION
+1. Electrical and Electronic Engineering
+   Institution: Daffodil International University
+   Year: Class of '30
+   Details: CGPA 3.91/4.00 · L1-T3 (running)
+
+2. Higher Secondary Certificate (HSC)
+   Institution: Singra Damdama Pilot School and College
+   Year: Class of '24
+   Details: Golden A+ (5.00) · Marks: 1187/1300
+
+3. Secondary School Certificate (SSC)
+   Institution: Singra Damdama Pilot School and College
+   Year: Class of '22
+   Details: Golden A+ (5.00) · Marks: 1215/1300
+
+4. Junior School Certificate (JSC)
+   Institution: Singra Damdama Pilot School and College
+   Year: Class of '19
+   Details: Golden A+ (5.00) - Talentpool Scholarship · Marks: N/A
+
+5. Primary School Certificate (PSC)
+   Institution: BIAM Laboratory School and College
+   Year: Class of '16
+   Details: Golden A+ (5.00) - Talentpool Scholarship · Marks: 562/600
+
+RELEVANT COURSEWORK
+- Electrical Circuits I & II
+- Calculus I & II
+- Physics
+- Chemistry
+- Linear Algebra
+- Programming I
+
+ACADEMIC ACTIVITIES & HONORS
+1. Deathstorm V1 (LFR)
+   Date: Oct 27, 2026 - Present
+   Role: Team Leader & Developer
+   Description: Our team has successfully built Deathstorm V1, a high-speed line follower robot. It uses PID control, an onboard 0.96-inch display, and built-in buttons for quick tuning. It runs at up to 1000 RPM and handles sharp 30°, 60°, and 90° turns.
+   Cover Image: https://i.ibb.co.com/TD0BXPr6/IMG-1461.jpg
+   Video: https://res.cloudinary.com/eu7hadpg/video/upload/v1796939247/VID_20261120_235824.mp4
