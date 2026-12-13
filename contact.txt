@@ -1,0 +1,19 @@
+Contact — K. M. Zakaria Alam
+URL: https://www.zakaria-akib.me/contact
+
+Header: Get in Touch
+
+CONTACT DETAILS
+Email: kmzakariaalam75@gmail.com
+Phone: +8801916801222
+Location: Dhaka, Bangladesh
+Facebook: facebook.com/zkrkjakb (https://www.facebook.com/zkrkjakb)
+WhatsApp: zakaria_akib (https://wa.me/zakaria_akib)
+LinkedIn: linkedin.com/in/zakaria-akib (https://www.linkedin.com/in/zakaria-akib)
+GitHub: github.com/zakaria-akib (https://www.github.com/zakaria-akib/)
+Codeforces: codeforces.com/profile/spidercat (https://codeforces.com/profile/spidercat)
+AtCoder: atcoder.jp/users/zkrkjakb (https://atcoder.jp/users/zkrkjakb)
+
+DIRECT MESSAGE FORM
+Fields: Your Name, Your Email, Subject, Message
+Action: Opens the visitor's email app (mailto:kmzakariaalam75@gmail.com) pre-filled with their subject and message details.
